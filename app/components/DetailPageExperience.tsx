@@ -67,6 +67,11 @@ export default function DetailPageExperience({
   const [ads, setAds] = useState<any[]>([]);
   const [closedAdIds, setClosedAdIds] = useState<string[]>([]);
   const [scrollProgress, setScrollProgress] = useState(0);
+  const [authorImageError, setAuthorImageError] = useState(false);
+
+  React.useEffect(() => {
+    setAuthorImageError(false);
+  }, [article?.slug, article?._id, article?.id]);
 
   React.useEffect(() => {
     const handleScroll = () => {
@@ -680,8 +685,8 @@ export default function DetailPageExperience({
                 {designStyle !== "minimal-focus" && !article.hideAuthorSection && (
                   <div className="flex items-center gap-3 mb-6 select-none">
                     <div className="w-9 h-9 rounded-full overflow-hidden bg-zinc-100 flex items-center justify-center font-bold text-zinc-500 shrink-0 text-sm">
-                      {authorDetails.image
-                        ? <img src={authorDetails.image} alt={authorDetails.name} className="w-full h-full object-cover" />
+                      {authorDetails.image && !authorImageError
+                        ? <img src={authorDetails.image} alt="" className="w-full h-full object-cover" onError={() => setAuthorImageError(true)} />
                         : authorDetails.name.charAt(0)}
                     </div>
                     <div>
@@ -868,7 +873,7 @@ export default function DetailPageExperience({
                     {/* Avatar */}
                     <div className="relative shrink-0">
                       <div className={`w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-red-50 ${accentColorClass} flex items-center justify-center font-bold border-2 border-white shadow-md cursor-pointer text-lg sm:text-xl overflow-hidden`} onClick={() => setShowAuthorPanel(true)}>
-                        {authorDetails.image ? <img src={authorDetails.image} alt={authorDetails.name} className="w-full h-full object-cover" /> : authorDetails.name.charAt(0)}
+                        {authorDetails.image && !authorImageError ? <img src={authorDetails.image} alt="" className="w-full h-full object-cover" onError={() => setAuthorImageError(true)} /> : authorDetails.name.charAt(0)}
                       </div>
                     </div>
                     
@@ -907,7 +912,7 @@ export default function DetailPageExperience({
               <div className="my-10 border border-zinc-200 bg-white p-5 select-none rounded shadow-3xs text-left animate-[admin-fade-in_0.3s_ease-out]">
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 rounded bg-zinc-100 flex items-center justify-center font-bold text-zinc-700 overflow-hidden">
-                    {authorDetails.image ? <img src={authorDetails.image} alt={authorDetails.name} className="w-full h-full object-cover" /> : authorDetails.name.charAt(0)}
+                    {authorDetails.image && !authorImageError ? <img src={authorDetails.image} alt="" className="w-full h-full object-cover" onError={() => setAuthorImageError(true)} /> : authorDetails.name.charAt(0)}
                   </div>
                   <div>
                     <p className="text-sm font-bold text-zinc-900">{authorDetails.name}</p>
@@ -1272,7 +1277,7 @@ export default function DetailPageExperience({
             <div className="flex-grow p-6 sm:p-8 space-y-6">
               <div className="flex flex-col items-center text-center space-y-3">
                 <div className="w-24 h-24 rounded-full bg-zinc-200 flex items-center justify-center font-bold text-zinc-555 border-2 border-zinc-300 shadow-md text-3xl overflow-hidden">
-                  {authorDetails.image ? <img src={authorDetails.image} alt={authorDetails.name} className="w-full h-full object-cover" /> : authorDetails.name.charAt(0)}
+                  {authorDetails.image && !authorImageError ? <img src={authorDetails.image} alt="" className="w-full h-full object-cover" onError={() => setAuthorImageError(true)} /> : authorDetails.name.charAt(0)}
                 </div>
                 <div>
                   <p className="font-editorial-title text-2xl font-black text-zinc-900 leading-snug">
