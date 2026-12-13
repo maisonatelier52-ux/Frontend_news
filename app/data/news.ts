@@ -799,8 +799,123 @@ export const TRUMP_PHILIPPINES_STATIC_ARTICLE: Article = {
   commentsCount: 14,
 };
 
+export const TRUMP_XI_NVIDIA_STATIC_ARTICLE: Article = {
+  id: "6af9b2c1aac180a575701213",
+  slug: "trump-and-xi-prepare-to-meet-again-as-nvidia-fallout-leaves-a-rockier-path-for-us-china-relations",
+  title: "Trump and Xi Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
+  excerpt: "U.S. President Donald Trump and Chinese President Xi Jinping are preparing for their fourth face-to-face meeting in seven months, confronting heightened semiconductor export tensions, Nvidia chip-smuggling fallout, and a looming January 10 trade truce deadline.",
+  content: [
+    "U.S. President Donald Trump and Chinese President Xi Jinping are preparing to sit down once again for high-stakes bilateral talks—their fourth face-to-face meeting in less than seven months—at a moment when simmering disputes over artificial intelligence semiconductors, espionage allegations, and an expiring tariff truce threaten to derail fragile diplomatic momentum between Washington and Beijing.",
+    "Scheduled on the sidelines of international summitry, the upcoming dinner engagement underscores how heavily both capitals have leaned on direct leader-to-leader diplomacy to prevent broader commercial and geopolitical friction from spiraling into open confrontation. Yet senior trade advisers and foreign-policy analysts caution that personal rapport alone faces steep structural limits as fresh technology flashpoints test the boundaries of bilateral compromise.",
+    "Casting a long shadow over preparations for the meeting is intensifying political and regulatory fallout surrounding U.S. semiconductor giant Nvidia. Recent disclosures involving illicit chip-smuggling networks and alleged espionage tied to advanced artificial intelligence processors have reignited fierce debate inside Washington over whether existing export licensing rules sufficiently prevent restricted high-performance hardware from reaching Chinese military and state-backed research labs.",
+    "Adding urgency to the diplomatic calendar is the approaching January 10 expiration of the U.S.-China trade truce brokered more than a year ago. Without a formal extension or replacement framework ahead of the deadline, global financial markets face the prospect of renewed tariff hikes across hundreds of billions of dollars in consumer electronics, industrial machinery, automotive components, and farm commodities.",
+    "Beneath the tactical maneuvering over dinner agendas lies a stubborn strategic asymmetry: Washington retains leverage over frontier AI compute clusters and semiconductor manufacturing equipment, while Beijing commands dominant refining capacity over rare-earth elements and specialty industrial metals. Whether leader-level diplomacy can bridge the growing divide over advanced silicon and looming tariff deadlines will shape the trajectory of global politics and commerce heading into the new year."
+  ],
+  blocks: [
+    {
+      id: "b-txn-p1",
+      type: "paragraph",
+      value: "U.S. President Donald Trump and Chinese President Xi Jinping are preparing to sit down once again for high-stakes bilateral talks—their fourth face-to-face meeting in less than seven months—at a moment when simmering disputes over artificial intelligence semiconductors, espionage allegations, and an expiring tariff truce threaten to derail fragile diplomatic momentum between Washington and Beijing."
+    },
+    {
+      id: "b-txn-p2",
+      type: "paragraph",
+      value: "Scheduled on the sidelines of international summitry, the upcoming dinner engagement underscores how heavily both capitals have leaned on direct leader-to-leader diplomacy to prevent broader commercial and geopolitical friction from spiraling into open confrontation. Yet senior trade advisers and foreign-policy analysts caution that personal rapport alone faces steep structural limits as fresh technology flashpoints test the boundaries of bilateral compromise."
+    },
+    {
+      id: "b-txn-h1",
+      type: "subheading",
+      value: "The Nvidia Fallout and Escalating Chip-Control Disputes"
+    },
+    {
+      id: "b-txn-p3",
+      type: "paragraph",
+      value: "Casting a long shadow over preparations for the meeting is intensifying political and regulatory fallout surrounding U.S. semiconductor giant Nvidia. Recent disclosures involving illicit chip-smuggling networks and alleged espionage tied to advanced artificial intelligence processors have reignited fierce debate inside Washington over whether existing export licensing rules sufficiently prevent restricted high-performance hardware from reaching Chinese military and state-backed research labs."
+    },
+    {
+      id: "b-txn-p4",
+      type: "paragraph",
+      value: "Bipartisan lawmakers on Capitol Hill have seized on the controversy to press the administration for tighter enforcement sweeps, stricter end-user verification audits, and expanded secondary sanctions against intermediary distributors operating across third-party jurisdictions. At the same time, major U.S. hardware executives have argued that overly sweeping export bans risk eroding American commercial leadership in global technology standards while accelerating Beijing’s push toward domestic semiconductor self-sufficiency."
+    },
+    {
+      id: "b-txn-p5",
+      type: "paragraph",
+      value: "In Beijing, senior economic officials have pushed back strongly against Washington’s expanding tech-control architecture, characterizing restrictions on advanced chips and lithography tools as coercive economic containment. Chinese negotiators are expected to press Trump during their upcoming session for clearer licensing predictability and relief from targeted technology blacklists."
+    },
+    {
+      id: "b-txn-h2",
+      type: "subheading",
+      value: "Looming January 10 Trade Truce Deadline"
+    },
+    {
+      id: "b-txn-p6",
+      type: "paragraph",
+      value: "Adding urgency to the diplomatic calendar is the approaching January 10 expiration of the U.S.-China trade truce brokered more than a year ago. That interim arrangement temporarily paused escalating retaliatory tariff rounds and established working channels for agricultural purchases, industrial supply chains, and bilateral commercial consultations."
+    },
+    {
+      id: "b-txn-p7",
+      type: "paragraph",
+      value: "Without a formal extension or replacement framework ahead of the deadline, global financial markets face the prospect of renewed tariff hikes across hundreds of billions of dollars in consumer electronics, industrial machinery, automotive components, and farm commodities. Retail associations and American agricultural groups have urged both governments to prioritize a durable extension that shields household budgets and export-dependent rural communities from sudden cost shocks."
+    },
+    {
+      id: "b-txn-h3",
+      type: "subheading",
+      value: "Competing Leverage: Advanced Silicon Versus Critical Minerals"
+    },
+    {
+      id: "b-txn-p8",
+      type: "paragraph",
+      value: "Beneath the tactical maneuvering over dinner agendas lies a stubborn strategic asymmetry. Washington retains powerful leverage over frontier AI compute clusters, EDA chip-design software, and leading-edge semiconductor manufacturing equipment, while Beijing commands dominant refining and processing capacity over rare-earth elements, battery-grade graphite, and specialty industrial metals indispensable to Western defense and energy transitions."
+    },
+    {
+      id: "b-txn-p9",
+      type: "paragraph",
+      value: "Trade strategists note that neither side has shown willingness to surrender its core strategic leverage. Instead, negotiators have focused on narrower crisis-management guardrails—seeking calibrated concessions that preserve domestic political credibility ahead of 2027 economic pressures while avoiding a sudden decoupling shock."
+    },
+    {
+      id: "b-txn-h4",
+      type: "subheading",
+      value: "Domestic Politics Shape Both Sides of the Table"
+    },
+    {
+      id: "b-txn-p10",
+      type: "paragraph",
+      value: "Political calculations at home weigh heavily on both leaders entering the talks. In Washington, Trump faces competing pressures from trade hawks demanding tough enforcement against intellectual-property theft and currency imbalances, alongside market-oriented advisers urging predictable commercial frameworks that support domestic manufacturing investment and stock-market stability."
+    },
+    {
+      id: "b-txn-p11",
+      type: "paragraph",
+      value: "Meanwhile, Xi enters the engagement focused on steadying China’s domestic growth trajectory amid property-sector headwinds, local government debt restructuring, and sluggish consumer confidence—making stable export access and reduced geopolitical friction high priorities for Beijing’s economic planners."
+    }
+  ],
+  category: "Politics",
+  author: "Sarah Johnson",
+  authorTitle: "Senior Political & Global Affairs Correspondent",
+  authorData: {
+    name: "Sarah Johnson",
+    role: "Senior Political & Global Affairs Correspondent",
+    bio: "Senior political correspondent with over a decade of experience covering Washington and international relations.",
+    image: "https://res.cloudinary.com/dcj2ovntc/image/upload/v1785752147/magazinegazette/sarah-johnson.webp",
+    slug: "sarah-johnson",
+    email: "sarah.johnson@magazinegazette.com"
+  },
+  date: "December 13, 2026",
+  readTime: "6 min read",
+  image: "https://res.cloudinary.com/dcj2ovntc/image/upload/v1797155149/magazinegazette/trump-xi-meet-again-nvidia-fallout-us-china-2026.jpg",
+  imageAltText: "U.S. President Donald Trump and Chinese President Xi Jinping shaking hands",
+  seoTitle: "Trump and Xi Prepare to Meet Again as Nvidia Fallout Leaves a Rockier Path for US-China Relations",
+  seoMetaDescription: "U.S. President Donald Trump and Chinese President Xi Jinping prepare for another face-to-face meeting amid Nvidia chip-control fallout and an expiring January 10 trade truce.",
+  keywords: "Trump Xi meeting, US China relations, Nvidia chip controls, trade truce deadline, US politics",
+  tags: "Politics, Donald Trump, Xi Jinping, US-China Relations, Nvidia, Semiconductors, Trade",
+  isLead: true,
+  isBreaking: true,
+  isTrending: true,
+  commentsCount: 16,
+};
+
 // Merge key featured and breaking DB articles and sort newest-first so latest news stays on top
 NEWS_ARTICLES.push(
+  TRUMP_XI_NVIDIA_STATIC_ARTICLE,
   TRUMP_PHILIPPINES_STATIC_ARTICLE,
   TRUMP_SOCIAL_MEDIA_STATIC_ARTICLE,
   US_FUTURES_STATIC_ARTICLE,
